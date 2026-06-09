@@ -1,0 +1,24 @@
+{
+  "merchant": {
+    "id": "casa-verde",
+    "name": "Casa Verde",
+    "currency": "USD",
+    "cuisine": "Mexican"
+  },
+  "discounts": {
+    "WELCOME10": { "type": "percent", "value": 10, "label": "Welcome 10% off" },
+    "TACO5": { "type": "amount", "value": 500, "label": "$5 off taco tuesday" }
+  },
+  "items": [
+    { "id": "chips-guac", "name": "Chips & Guacamole", "price": 1000, "category": "Starters", "available": true },
+    { "id": "elote", "name": "Elote (street corn)", "price": 800, "category": "Starters", "available": true },
+    { "id": "taco-carnitas", "name": "Carnitas Taco", "price": 500, "category": "Tacos", "available": true },
+    { "id": "taco-al-pastor", "name": "Al Pastor Taco", "price": 550, "category": "Tacos", "available": true },
+    { "id": "taco-pescado", "name": "Baja Fish Taco", "price": 650, "category": "Tacos", "available": true },
+    { "id": "burrito-carne", "name": "Carne Asada Burrito", "price": 1500, "category": "Burritos", "available": true },
+    { "id": "quesadilla", "name": "Cheese Quesadilla", "price": 1200, "category": "Burritos", "available": true },
+    { "id": "churros", "name": "Churros", "price": 700, "category": "Dessert", "available": true },
+    { "id": "horchata", "name": "Horchata", "price": 500, "category": "Drinks", "available": true },
+    { "id": "margarita", "name": "Classic Margarita", "price": 1300, "category": "Drinks", "available": true }
+  ]
+}

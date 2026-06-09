@@ -1,0 +1,24 @@
+{
+  "merchant": {
+    "id": "sakura",
+    "name": "Sakura Izakaya",
+    "currency": "USD",
+    "cuisine": "Japanese"
+  },
+  "discounts": {
+    "WELCOME10": { "type": "percent", "value": 10, "label": "Welcome 10% off" },
+    "SAKE5": { "type": "amount", "value": 500, "label": "$5 off sake flight" }
+  },
+  "items": [
+    { "id": "edamame", "name": "Edamame", "price": 700, "category": "Small Plates", "available": true },
+    { "id": "gyoza", "name": "Pork Gyoza (5 pc)", "price": 1200, "category": "Small Plates", "available": true },
+    { "id": "karaage", "name": "Chicken Karaage", "price": 1300, "category": "Small Plates", "available": true },
+    { "id": "salmon-nigiri", "name": "Salmon Nigiri (2 pc)", "price": 900, "category": "Sushi", "available": true },
+    { "id": "tuna-roll", "name": "Spicy Tuna Roll", "price": 1500, "category": "Sushi", "available": true },
+    { "id": "dragon-roll", "name": "Dragon Roll", "price": 1800, "category": "Sushi", "available": true },
+    { "id": "tonkotsu-ramen", "name": "Tonkotsu Ramen", "price": 1900, "category": "Ramen", "available": true },
+    { "id": "miso-ramen", "name": "Miso Ramen", "price": 1700, "category": "Ramen", "available": true },
+    { "id": "mochi", "name": "Mochi Ice Cream (3 pc)", "price": 800, "category": "Dessert", "available": true },
+    { "id": "sake-flight", "name": "Sake Flight", "price": 1600, "category": "Drinks", "available": true }
+  ]
+}

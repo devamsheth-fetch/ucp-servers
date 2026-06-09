@@ -1,0 +1,23 @@
+{
+  "merchant": {
+    "id": "trattoria",
+    "name": "Trattoria North Beach",
+    "currency": "USD",
+    "cuisine": "Italian"
+  },
+  "discounts": {
+    "WELCOME10": { "type": "percent", "value": 10, "label": "Welcome 10% off" },
+    "PASTA5": { "type": "amount", "value": 500, "label": "$5 off pasta night" }
+  },
+  "items": [
+    { "id": "bruschetta", "name": "Bruschetta al Pomodoro", "price": 1100, "category": "Antipasti", "available": true },
+    { "id": "calamari", "name": "Fried Calamari", "price": 1600, "category": "Antipasti", "available": true },
+    { "id": "spaghetti-pomodoro", "name": "Spaghetti al Pomodoro", "price": 1900, "category": "Pasta", "available": true },
+    { "id": "tagliatelle-bolognese", "name": "Tagliatelle Bolognese", "price": 2400, "category": "Pasta", "available": true },
+    { "id": "linguine-vongole", "name": "Linguine alle Vongole", "price": 2700, "category": "Pasta", "available": true },
+    { "id": "margherita", "name": "Pizza Margherita", "price": 1800, "category": "Pizza", "available": true },
+    { "id": "diavola", "name": "Pizza Diavola", "price": 2100, "category": "Pizza", "available": true },
+    { "id": "tiramisu", "name": "Tiramisu", "price": 1000, "category": "Dolci", "available": true },
+    { "id": "chianti-glass", "name": "Chianti (glass)", "price": 1400, "category": "Drinks", "available": true }
+  ]
+}
